@@ -1,0 +1,46 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+secrets/
+
+# Generated audit output
+audit-output/
+reports/
+exports/
+output/
+logs/
+runtime/
+data/
+*.log
+*.jsonl
+*.csv
+*.html
+*.md.report
+
+# Databases and local state
+*.db
+*.sqlite
+*.sqlite3
+
+# PowerShell / editor / OS noise
+*.ps1xml
+*.psd1.user
+*.psm1.user
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Build and dependency folders
+node_modules/
+dist/
+build/
+target/
+**/target/
+
+# Python helper environments, if added later
+.venv/
+venv/
+__pycache__/
+*.py[cod]
